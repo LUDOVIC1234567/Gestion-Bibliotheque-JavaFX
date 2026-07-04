@@ -1,0 +1,164 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.CheckBox?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.text.Font?>
+
+<StackPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="800.0" prefWidth="900.0" xmlns="http://javafx.com/javafx/24.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="application.AdherantController">
+   <children>
+      <AnchorPane prefHeight="200.0" prefWidth="200.0">
+         <children>
+            <AnchorPane layoutX="22.0" layoutY="115.0" prefHeight="685.0" prefWidth="882.0" style="-fx-background-color: #FFF1D9;">
+               <children>
+                  <Label layoutX="49.0" layoutY="37.0" prefHeight="30.0" prefWidth="114.0" text="Matricule">
+                     <font>
+                        <Font name="Times New Roman" size="20.0" />
+                     </font>
+                  </Label>
+                  <Label layoutX="49.0" layoutY="69.0" prefHeight="30.0" prefWidth="91.0" text="Nom">
+                     <font>
+                        <Font name="Times New Roman" size="20.0" />
+                     </font>
+                  </Label>
+                  <Label layoutX="49.0" layoutY="107.0" prefHeight="30.0" prefWidth="91.0" text="Prenom">
+                     <font>
+                        <Font name="Times New Roman" size="20.0" />
+                     </font>
+                  </Label>
+                  <Label layoutX="29.0" layoutY="193.0" prefHeight="30.0" prefWidth="105.0" text="Date Naiss">
+                     <font>
+                        <Font name="Times New Roman" size="20.0" />
+                     </font>
+                  </Label>
+                  <Label layoutX="38.0" layoutY="152.0" prefHeight="30.0" prefWidth="105.0" text="Genre">
+                     <font>
+                        <Font name="Times New Roman" size="20.0" />
+                     </font>
+                  </Label>
+                  <Label layoutX="31.0" layoutY="238.0" prefHeight="30.0" prefWidth="91.0" text="Niveau">
+                     <font>
+                        <Font name="Times New Roman" size="20.0" />
+                     </font>
+                  </Label>
+                  <Label layoutX="359.0" layoutY="178.0" prefHeight="30.0" prefWidth="105.0" text="Telephone">
+                     <font>
+                        <Font name="Times New Roman" size="20.0" />
+                     </font>
+                  </Label>
+                  <Label layoutX="355.0" layoutY="41.0" prefHeight="30.0" prefWidth="91.0" text="Filiere">
+                     <font>
+                        <Font name="Times New Roman" size="20.0" />
+                     </font>
+                  </Label>
+                  <Label layoutX="355.0" layoutY="122.0" prefHeight="30.0" prefWidth="157.0" text="Departement">
+                     <font>
+                        <Font name="Times New Roman" size="20.0" />
+                     </font>
+                  </Label>
+                  <Label layoutX="354.0" layoutY="84.0" prefHeight="30.0" prefWidth="184.0" text="Année universitaire">
+                     <font>
+                        <Font name="Times New Roman" size="20.0" />
+                     </font>
+                  </Label>
+                  <TextField fx:id="txtMatricule" layoutX="161.0" layoutY="40.0" />
+                  <TextField fx:id="txtNom" layoutX="161.0" layoutY="72.0" />
+                  <TextField fx:id="txtTelephone" layoutX="530.0" layoutY="181.0" prefHeight="25.0" prefWidth="149.0" />
+                  <TextField fx:id="txtAnneeUniversitaire" layoutX="521.0" layoutY="87.0" />
+                  <TextField fx:id="txtPrenom" layoutX="161.0" layoutY="109.0" />
+                  <DatePicker fx:id="dtpDateNaiss" layoutX="144.0" layoutY="196.0" prefHeight="25.0" prefWidth="149.0" />
+                  <ComboBox fx:id="cmbGenre" layoutX="157.0" layoutY="154.0" prefHeight="25.0" prefWidth="149.0" />
+                  <Button fx:id="btnNouveau" layoutX="176.0" layoutY="328.0" mnemonicParsing="false" onAction="#Nouveau" prefHeight="30.0" prefWidth="105.0" style="-fx-background-color: #084bd5;" text="Nouveau" textFill="WHITE">
+                     <font>
+                        <Font name="Times New Roman" size="16.0" />
+                     </font>
+                  </Button>
+                  <Button fx:id="btnEnregistrer" layoutX="303.0" layoutY="328.0" mnemonicParsing="false" onAction="#Enregistrer" prefHeight="30.0" prefWidth="114.0" style="-fx-background-color: #1b8141;" text="Enregister" textFill="WHITE">
+                     <font>
+                        <Font name="Times New Roman" size="16.0" />
+                     </font>
+                  </Button>
+                  <TableView fx:id="tableUsager" layoutX="28.0" layoutY="405.0" prefHeight="216.0" prefWidth="826.0" style="-fx-background-color: #1dd2de;">
+                     <columns>
+                        <TableColumn fx:id="colMatricule" prefWidth="61.0" text="Matricule" />
+                        <TableColumn fx:id="colNom" prefWidth="89.0" text="Nom" />
+                        <TableColumn fx:id="colPrenom" prefWidth="75.0" text="Prenom" />
+                        <TableColumn fx:id="colGenre" prefWidth="75.0" text="Genre" />
+                        <TableColumn fx:id="colDateNaiss" prefWidth="75.0" text="Date Naiss" />
+                        <TableColumn fx:id="colTelephone" prefWidth="75.0" text="Telephone" />
+                        <TableColumn fx:id="colDepartement" prefWidth="87.0" text="Departement" />
+                        <TableColumn fx:id="colFiliere" prefWidth="63.0" text="Filiere" />
+                        <TableColumn fx:id="colAnneeUniversitaire" text="Année universitaire" />
+                        <TableColumn fx:id="colNiveau" prefWidth="56.0" text="Niveau" />
+                        <TableColumn fx:id="colType" prefWidth="75.0" text="Type" />
+                     </columns>
+                  </TableView>
+                  <Button fx:id="btnModifier" layoutX="430.0" layoutY="328.0" mnemonicParsing="false" onAction="#Modifier" prefHeight="30.0" prefWidth="105.0" style="-fx-background-color: #0054ff;" text="Modifier" textFill="WHITE">
+                     <font>
+                        <Font name="Times New Roman" size="16.0" />
+                     </font>
+                  </Button>
+                  <TextField fx:id="txtNiveau" layoutX="147.0" layoutY="241.0" />
+                  <TextField fx:id="txtFiliere" layoutX="519.0" layoutY="44.0" prefHeight="25.0" prefWidth="150.0" />
+                  <Label layoutX="286.0" layoutY="-1.0" prefHeight="30.0" prefWidth="114.0" text="Etudiant">
+                     <font>
+                        <Font name="Times New Roman" size="20.0" />
+                     </font>
+                  </Label>
+                  <Label layoutX="436.0" prefHeight="30.0" prefWidth="114.0" text="Enseignant">
+                     <font>
+                        <Font name="Times New Roman" size="20.0" />
+                     </font>
+                  </Label>
+                  <Button fx:id="btnSupprimer" layoutX="549.0" layoutY="328.0" mnemonicParsing="false" onAction="#Supprimer" prefHeight="30.0" prefWidth="114.0" style="-fx-background-color: #f9004b;" text="Supprimer" textFill="WHITE">
+                     <font>
+                        <Font name="Times New Roman" size="16.0" />
+                     </font>
+                  </Button>
+                  <CheckBox fx:id="chbEnseignant" layoutX="403.0" layoutY="6.0" mnemonicParsing="false" />
+                  <CheckBox fx:id="chbEtudiant" layoutX="252.0" layoutY="6.0" mnemonicParsing="false" />
+                  <ComboBox fx:id="cmbDepartement" layoutX="526.0" layoutY="130.0" prefHeight="25.0" prefWidth="149.0" />
+                  <Button fx:id="btnSuivant1" layoutX="715.0" layoutY="26.0" mnemonicParsing="false" onAction="#Suivant" prefHeight="30.0" prefWidth="142.0" style="-fx-background-color: #0054ff;" text="Suivant" textFill="WHITE">
+                     <font>
+                        <Font name="Times New Roman" size="16.0" />
+                     </font>
+                  </Button>
+                  <Button fx:id="btnRegistrePointage" layoutX="711.0" layoutY="71.0" mnemonicParsing="false" onAction="#RegistrePointage" prefHeight="32.0" prefWidth="149.0" style="-fx-background-color: #068707;" text="Registre Pointage" textFill="WHITE">
+                     <font>
+                        <Font name="Times New Roman" size="17.0" />
+                     </font>
+                  </Button>
+               </children>
+            </AnchorPane>
+            <AnchorPane layoutX="2.0" layoutY="5.0" prefHeight="95.0" prefWidth="894.0" style="-fx-background-color: #063970;">
+               <children>
+                  <ImageView fitHeight="72.0" fitWidth="83.0" layoutX="3.0" layoutY="12.0" pickOnBounds="true" preserveRatio="true">
+                     <image>
+                        <Image url="@../Image/Gemini_Generated_Image_8rw5cc8rw5cc8rw5.png" />
+                     </image>
+                  </ImageView>
+                  <Button fx:id="btnTableaudeBord" layoutX="721.0" layoutY="34.0" mnemonicParsing="false" onAction="#Tableau_de_Bord" prefHeight="25.0" prefWidth="142.0" text="Tableau de Bord">
+                     <font>
+                        <Font name="Times New Roman" size="16.0" />
+                     </font>
+                  </Button>
+                  <Label layoutX="389.0" layoutY="31.0" prefHeight="34.0" prefWidth="264.0" text="List Des Adhérants" textFill="#f2bb26">
+                     <font>
+                        <Font name="Times New Roman" size="30.0" />
+                     </font>
+                  </Label>
+               </children>
+            </AnchorPane>
+         </children>
+      </AnchorPane>
+   </children>
+</StackPane>

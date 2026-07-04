@@ -1,0 +1,87 @@
+/* JavaFX CSS - Leave this comment until you have at least create one rule which uses -fx-Property */
+.root {
+    -fx-background-color: #F8F9FA;
+    -fx-font-family: 'Poppins';
+}
+
+
+/* === CHAMPS DE SAISIE === */
+.text-field, .combo-box, .date-picker {
+    -fx-background-color: #FFFFFF;
+    -fx-border-color: #CED4DA;
+    -fx-border-radius: 6;
+    -fx-background-radius: 6;
+    -fx-padding: 4 6;
+    -fx-prompt-text-fill: #ADB5BD;
+}
+
+/* === BOUTONS === */
+.button {
+    -fx-background-radius: 8;
+    -fx-font-weight: 600;
+    -fx-padding: 6 12;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(gaussian, rgba(0,0.15,0,), 4, 0.3, 0, 2);
+}
+
+/* === Bouton primaire (ENREGISTRER) === */
+.button-primary {
+    -fx-background-color: #27AE60;
+    -fx-text-fill: white;
+}
+.button-primary:hover {
+    -fx-background-color: #219150;
+}
+
+/* === Bouton secondaire (NOUVEAU) === */
+.button-secondary {
+    -fx-background-color: #3498DB;
+    -fx-text-fill: white;
+}
+.button-secondary:hover {
+    -fx-background-color: #2E86C1;
+}
+
+/* === Bouton danger (SUPPRIMER) === */
+.button-danger {
+    -fx-background-color: #E74C3C;
+    -fx-text-fill: white;
+}
+.button-danger:hover {
+    -fx-background-color: #C0392B;
+}
+
+/* === Bouton neutre (RECHERCHER) === */
+.button-neutral {
+    -fx-background-color: #BDC3C7;
+    -fx-text-fill: #2C3E50;
+}
+.button-neutral:hover {
+    -fx-background-color: #AAB7B8;
+}
+
+/* === TABLEAU === */
+.table-view {
+    -fx-background-color: #FFFFFF;
+    -fx-border-color: #E9ECEF;
+    -fx-border-radius: 8;
+    -fx-background-radius: 8;
+    -fx-table-cell-border-color: transparent;
+}
+
+.table-column {
+    -fx-font-weight: bold;
+    -fx-text-fill: #2C3E50;
+}
+
+.table-row-cell:odd {
+    -fx-background-color: #F2F4F4;
+}
+.table-row-cell:even {
+    -fx-background-color: #FFFFFF;
+}
+
+.table-row-cell:selected {
+    -fx-background-color: #27AE60;
+    -fx-text-fill: white;
+}

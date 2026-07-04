@@ -1,0 +1,245 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.chart.BarChart?>
+<?import javafx.scene.chart.CategoryAxis?>
+<?import javafx.scene.chart.NumberAxis?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ProgressBar?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.text.Font?>
+
+<StackPane prefHeight="600.0" prefWidth="860.0" xmlns="http://javafx.com/javafx/24.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="application.BiblioController">
+   <children>
+      <AnchorPane prefHeight="800.0" prefWidth="1200.0">
+         <children>
+            <AnchorPane layoutX="4.0" layoutY="19.0" prefHeight="108.0" prefWidth="1270.0" style="-fx-background-color: #063970;">
+               <children>
+                  <Button fx:id="btnDeconnexion" layoutX="1130.0" layoutY="47.0" mnemonicParsing="false" onAction="#Deconnexion" style="-fx-background-color: #fc4b30;" text="Deconnexion">
+                     <graphic>
+                        <ImageView fitHeight="26.0" fitWidth="36.0" pickOnBounds="true" preserveRatio="true">
+                           <image>
+                              <Image url="@../Image/shutdown_48px.png" />
+                           </image>
+                        </ImageView>
+                     </graphic></Button>
+                  <ImageView fitHeight="72.0" fitWidth="130.0" layoutX="14.0" layoutY="12.0" pickOnBounds="true" preserveRatio="true">
+                     <image>
+                        <Image url="@../Image/Gemini_Generated_Image_8rw5cc8rw5cc8rw5.png" />
+                     </image>
+                  </ImageView>
+                  <Label layoutX="473.0" layoutY="37.0" prefHeight="45.0" prefWidth="402.0" text="Bibliotheque Universitaire" textFill="#f2bb26">
+                     <font>
+                        <Font name="Times New Roman Bold" size="30.0" />
+                     </font>
+                  </Label>
+               </children>
+            </AnchorPane>
+            <AnchorPane layoutX="7.0" layoutY="128.0" prefHeight="613.0" prefWidth="176.0" style="-fx-background-color: #FFF1D9;">
+               <children>
+                  <Button fx:id="btnAdherant" layoutX="17.0" layoutY="150.0" mnemonicParsing="false" onAction="#Adherant" prefHeight="41.0" prefWidth="145.0" style="-fx-background-color: #f7f6da; -fx-border-color: #e3e2d3; -fx-background-radius: 8; -fx-border-radius: 8;" text="Adherant">
+                     <font>
+                        <Font name="Times New Roman Italic" size="19.0" />
+                     </font>
+                     <graphic>
+                        <ImageView fitHeight="27.0" fitWidth="34.0" pickOnBounds="true" preserveRatio="true">
+                           <image>
+                              <Image url="@../Image/people_50px.png" />
+                           </image>
+                        </ImageView>
+                     </graphic>
+                  </Button>
+                  <Button fx:id="btnOuvrage" layoutX="17.0" layoutY="287.0" mnemonicParsing="false" onAction="#Ouvrage" prefHeight="41.0" prefWidth="145.0" style="-fx-background-color: #f7f6da; -fx-border-color: #e3e2d3; -fx-background-radius: 8; -fx-border-radius: 8;" text="Ouvrage">
+                     <font>
+                        <Font name="Times New Roman Italic" size="19.0" />
+                     </font>
+                     <graphic>
+                        <ImageView fitHeight="27.0" fitWidth="33.0" pickOnBounds="true" preserveRatio="true">
+                           <image>
+                              <Image url="@../Image/books_64px.png" />
+                           </image>
+                        </ImageView>
+                     </graphic>
+                  </Button>
+                  <Button fx:id="btnEmprunter" layoutX="14.0" layoutY="218.0" mnemonicParsing="false" onAction="#Emprunter" prefHeight="38.0" prefWidth="145.0" style="-fx-background-color: #f7f6da; -fx-border-color: #e3e2d3; -fx-background-radius: 8; -fx-border-radius: 8;" text="Emprunter">
+                     <font>
+                        <Font name="Times New Roman Italic" size="19.0" />
+                     </font>
+                     <graphic>
+                        <ImageView fitHeight="24.0" fitWidth="28.0" pickOnBounds="true" preserveRatio="true">
+                           <image>
+                              <Image url="@../Image/external_30px.png" />
+                           </image>
+                        </ImageView>
+                     </graphic>
+                  </Button>
+                  <Button fx:id="btnStatistique" layoutX="19.0" layoutY="361.0" mnemonicParsing="false" onAction="#Statistique" prefHeight="43.0" prefWidth="145.0" style="-fx-background-color: #f7f6da; -fx-border-color: #e3e2d3; -fx-background-radius: 8; -fx-border-radius: 8;" text="Statisques">
+                     <font>
+                        <Font name="Times New Roman Italic" size="19.0" />
+                     </font>
+                     <graphic>
+                        <ImageView fitHeight="29.0" fitWidth="30.0" pickOnBounds="true" preserveRatio="true">
+                           <image>
+                              <Image url="@../Image/combo_chart_50px.png" />
+                           </image>
+                        </ImageView>
+                     </graphic>
+                  </Button>
+                  <Button fx:id="btnAccueil" layoutX="17.0" layoutY="86.0" mnemonicParsing="false" onAction="#Accueil" prefHeight="40.0" prefWidth="145.0" style="-fx-background-color: #f7f6da; -fx-border-color: #e3e2d3; -fx-background-radius: 8; -fx-border-radius: 8;" text="Accueil">
+                     <font>
+                        <Font name="Times New Roman Italic" size="19.0" />
+                     </font>
+                     <graphic>
+                        <ImageView fitHeight="26.0" fitWidth="36.0" pickOnBounds="true" preserveRatio="true">
+                           <image>
+                              <Image url="@../Image/home_50px.png" />
+                           </image>
+                        </ImageView>
+                     </graphic>
+                  </Button>
+                  <Button fx:id="btnParametre" layoutX="20.0" layoutY="434.0" mnemonicParsing="false" onAction="#Parametre" prefHeight="38.0" prefWidth="145.0" style="-fx-background-color: #f7f6da; -fx-border-color: #e3e2d3; -fx-background-radius: 8; -fx-border-radius: 8;" text="Parametre">
+                     <font>
+                        <Font name="Times New Roman Italic" size="19.0" />
+                     </font>
+                     <graphic>
+                        <ImageView fitHeight="30.0" fitWidth="36.0" pickOnBounds="true" preserveRatio="true">
+                           <image>
+                              <Image url="@../Image/settings_30px.png" />
+                           </image>
+                        </ImageView>
+                     </graphic>
+                  </Button>
+               </children>
+            </AnchorPane>
+            <AnchorPane layoutX="178.0" layoutY="127.0" prefHeight="613.0" prefWidth="1098.0">
+               <children>
+                  <AnchorPane layoutX="390.0" layoutY="40.0" prefHeight="108.0" prefWidth="318.0" style="-fx-background-color: #FFFFFF;">
+                     <children>
+                        <Label layoutX="16.0" layoutY="67.0" prefHeight="21.0" prefWidth="118.0" text="Nouveaux Inscrits">
+                           <font>
+                              <Font name="Times New Roman" size="16.0" />
+                           </font>
+                        </Label>
+                        <Label fx:id="lblNouveauxInscrits" layoutX="16.0" layoutY="20.0" prefHeight="21.0" prefWidth="70.0" text="0">
+                           <font>
+                              <Font name="Times New Roman" size="30.0" />
+                           </font>
+                        </Label>
+                     </children>
+                  </AnchorPane>
+                  <AnchorPane layoutX="16.0" layoutY="40.0" prefHeight="108.0" prefWidth="342.0" style="-fx-background-color: #FFFFFF;">
+                     <children>
+                        <Label layoutX="14.0" layoutY="62.0" prefHeight="27.0" prefWidth="131.0" text="Ouvrages Totaux">
+                           <font>
+                              <Font name="Times New Roman" size="16.0" />
+                           </font>
+                        </Label>
+                        <Label fx:id="lblTotalOuvrages" layoutX="14.0" layoutY="23.0" prefHeight="27.0" prefWidth="131.0" text="0">
+                           <font>
+                              <Font name="Times New Roman" size="30.0" />
+                           </font>
+                        </Label>
+                     </children>
+                  </AnchorPane>
+                  <AnchorPane layoutX="391.0" layoutY="164.0" prefHeight="160.0" prefWidth="318.0" style="-fx-background-color: #FFFFFF;">
+                     <children>
+                        <Label layoutX="93.0" layoutY="22.0" prefHeight="23.0" prefWidth="112.0" text="Utilisateurs">
+                           <font>
+                              <Font name="Times New Roman" size="20.0" />
+                           </font>
+                        </Label>
+                        <Label layoutX="25.0" layoutY="62.0" prefHeight="17.0" prefWidth="82.0" text="Etudiants">
+                           <font>
+                              <Font name="Times New Roman" size="16.0" />
+                           </font>
+                        </Label>
+                        <Label layoutX="25.0" layoutY="101.0" prefHeight="17.0" prefWidth="82.0" text="Enseignants">
+                           <font>
+                              <Font name="Times New Roman" size="16.0" />
+                           </font>
+                        </Label>
+                        <Label fx:id="lblEtudiants" layoutX="140.0" layoutY="53.0" prefHeight="17.0" prefWidth="82.0" text="0">
+                           <font>
+                              <Font name="Times New Roman" size="30.0" />
+                           </font>
+                        </Label>
+                        <Label fx:id="lblEnseignants" layoutX="140.0" layoutY="91.0" prefHeight="17.0" prefWidth="82.0" text="0">
+                           <font>
+                              <Font name="Times New Roman" size="30.0" />
+                           </font>
+                        </Label>
+                     </children>
+                  </AnchorPane>
+                  <AnchorPane layoutX="14.0" layoutY="164.0" prefHeight="136.0" prefWidth="349.0" style="-fx-background-color: #FFFFFF;">
+                     <children>
+                        <Label layoutX="16.0" layoutY="89.0" prefHeight="17.0" prefWidth="131.0" text="Emprunts en Retard">
+                           <font>
+                              <Font name="Times New Roman" size="16.0" />
+                           </font>
+                        </Label>
+                        <Label fx:id="lblEmpruntsRetard" layoutX="25.0" layoutY="25.0" prefHeight="17.0" prefWidth="112.0" text="0">
+                           <font>
+                              <Font name="Times New Roman" size="30.0" />
+                           </font>
+                        </Label>
+                     </children>
+                  </AnchorPane>
+                  <AnchorPane layoutX="392.0" layoutY="336.0" prefHeight="230.0" prefWidth="318.0" style="-fx-background-color: #FFFFFF;">
+                     <children>
+                        <Label layoutX="86.0" layoutY="14.0" text="Top Emprunt">
+                           <font>
+                              <Font name="Times New Roman" size="16.0" />
+                           </font>
+                        </Label>
+                        <Label fx:id="lblTop1Titre" layoutX="35.0" layoutY="43.0" text="Manuels de cours">
+                           <font>
+                              <Font name="Times New Roman" size="16.0" />
+                           </font>
+                        </Label>
+                        <Label fx:id="lblTop2Titre" layoutX="35.0" layoutY="79.0" text="Ouvrage de science">
+                           <font>
+                              <Font name="Times New Roman" size="16.0" />
+                           </font>
+                        </Label>
+                        <Label fx:id="lblTop3Titre" layoutX="35.0" layoutY="114.0" text="Romans">
+                           <font>
+                              <Font name="Times New Roman" size="16.0" />
+                           </font>
+                        </Label>
+                        <Label layoutX="32.0" layoutY="153.0" text="Ressource numériques">
+                           <font>
+                              <Font name="Times New Roman" size="16.0" />
+                           </font>
+                        </Label>
+                        <ProgressBar fx:id="barTop1" layoutX="185.0" layoutY="43.0" prefHeight="18.0" prefWidth="112.0" progress="0.0" />
+                        <ProgressBar fx:id="barTop2" layoutX="185.0" layoutY="80.0" prefHeight="18.0" prefWidth="112.0" progress="0.0" />
+                        <ProgressBar fx:id="barTop3" layoutX="185.0" layoutY="114.0" prefHeight="18.0" prefWidth="112.0" progress="0.0" />
+                        <ProgressBar layoutX="185.0" layoutY="153.0" prefHeight="18.0" prefWidth="112.0" progress="0.0" />
+                     </children>
+                  </AnchorPane>
+                  <AnchorPane layoutX="16.0" layoutY="333.0" prefHeight="237.0" prefWidth="349.0" style="-fx-background-color: #FFFFFF;">
+                     <children>
+                        <Label layoutX="20.0" layoutY="21.0" prefHeight="19.0" prefWidth="145.0" text="Evolution Emprunts">
+                           <font>
+                              <Font name="Times New Roman" size="16.0" />
+                           </font>
+                        </Label>
+                        <BarChart fx:id="chartEmprunts" layoutX="7.0" layoutY="40.0" prefHeight="183.0" prefWidth="336.0">
+                          <xAxis>
+                            <CategoryAxis side="BOTTOM" />
+                          </xAxis>
+                          <yAxis>
+                            <NumberAxis side="LEFT" />
+                          </yAxis>
+                        </BarChart>
+                     </children>
+                  </AnchorPane>
+               </children>
+            </AnchorPane>
+         </children>
+      </AnchorPane>
+   </children>
+</StackPane>
